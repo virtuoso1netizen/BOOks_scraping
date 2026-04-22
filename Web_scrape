@@ -1,0 +1,77 @@
+# Book Pricing Intelligence Dashboard
+
+## Overview
+
+This project is an end-to-end data engineering pipeline that collects book market data from BooksToScrape, cleans and stores the data, and presents insights through an interactive Streamlit dashboard.
+
+## Business Problem
+
+Businesses often need competitor pricing and inventory data to make pricing, stocking, and market decisions. This project demonstrates how automated pipelines can turn public web data into usable business intelligence.
+
+## Features
+
+* Web scraping with pagination support
+* Handles missing fields and duplicate records
+* Cleans and standardizes price and stock data
+* Stores processed data in SQLite database / CSV
+* Interactive Streamlit dashboard
+* Search and price filtering
+* Cheapest books insights
+
+## Tech Stack
+
+* Python
+* Requests
+* BeautifulSoup4
+* Pandas
+* SQLite
+* Streamlit
+
+## Project Structure
+
+```text
+project/
+├── app.py
+├── scraper.py
+├── cleaned_books.csv
+├── books.db
+├── requirements.txt
+└── README.md
+```
+
+## How to Run Locally
+
+1. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Run scraper:
+
+```bash
+python scraper.py
+```
+
+3. Launch dashboard:
+
+```bash
+python -m streamlit run app.py
+```
+
+## Deployment
+
+Recommended: Streamlit Community Cloud.
+Upload the repository to GitHub and deploy `app.py`.
+
+## Future Improvements
+
+* Scheduled automatic refresh
+* Category-wise analytics
+* Price trend tracking
+* PostgreSQL cloud database
+* API endpoints with FastAPI
+
+## Author
+
+Created as a Data Engineering internship assignment project.
